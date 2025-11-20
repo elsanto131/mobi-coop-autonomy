@@ -1,0 +1,24 @@
+# --- DATASETS ---
+01_data/
+02_models/
+
+# --- OUTPUTS ---
+07_outputs/
+06_presentations/demo_videos/
+
+# --- PYTHON ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+env/
+venv/
+.ipynb_checkpoints/
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+
+# --- EDITORS ---
+.vscode/
+.idea/

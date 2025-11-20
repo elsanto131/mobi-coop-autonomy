@@ -1,0 +1,3 @@
+[submodule "00_external/openpilot"]
+	path = 00_external/openpilot
+	url = https://github.com/commaai/openpilot
